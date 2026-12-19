@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dots on Vorsatzpapier</title>
+		<link>https://vorsatzpapier.projektemacher.org/en/tags/dots/collection.json</link>
+		<description>Recent content in Dots on Vorsatzpapier</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+			<managingEditor>mail@christianmahnke.de (Christian Mahnke)</managingEditor>
+		
+		
+			<webMaster>mail@christianmahnke.de (Christian Mahnke)</webMaster>
+		
+		
+			<copyright>&lt;a href=&#34;https://projektemacher.org/&#34; target=&#34;_blank&#34;&gt;Projektemacher&lt;/a&gt;</copyright>
+		
+		
+			<atom:link href="https://vorsatzpapier.projektemacher.org/en/tags/dots/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Wallpaper</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/tapete-51/manifest.json</link>
+				<pubDate>Sat, 19 Dec 2026 10:28:42 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/tapete-51/manifest.json</guid>
+				<description>&lt;p&gt;The wallpaper for the 2026 Christmas card.&lt;/p&gt;&#xA;&lt;div class=&#34;source&#34;&gt;&#xA;I&#39;ve purchased it from the best supplier of historical wallpapers in Göttingen - &lt;a target=&#34;_blank&#34; href=&#34;http://zeitzeug.de/&#34;&gt;Zeitzeug&lt;/a&gt;.&#xA;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Wallpaper</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/tapete-26/manifest.json</link>
+				<pubDate>Thu, 26 Sep 2024 13:28:42 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/tapete-26/manifest.json</guid>
+				<description>&lt;p&gt;A rather &amp;ldquo;boring&amp;rdquo; wallpaper from the 80s, I had a similar one in my children&amp;rsquo;s room&amp;hellip;&lt;/p&gt;&#xA;&lt;div class=&#34;source&#34;&gt;&#xA;Diese Tapete habe ich bei der &lt;a target=&#34;_blank&#34; href=&#34;https://www.neue-arbeit-brockensammlung.de/geschaefte/gebrauchtmoebelkaufhaus/&#34;&gt;Brockensammlung Göttingen&lt;/a&gt; gefunden.&#xA;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Kultur-Kuriosa - First volume</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/kultur-kuriosa-1/manifest.json</link>
+				<pubDate>Tue, 22 Jun 2021 19:57:53 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/kultur-kuriosa-1/manifest.json</guid>
+				<description>&lt;p&gt;This is the first volume, the second will be posted next week. More about the &lt;a data-wikidata-entity=&#34;Q55674181&#34; href=&#34;https://de.wikipedia.org/wiki/Max_Kemmerich&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;author&lt;/a&gt; is available in the Wikipadia (in German only).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Wallpaper</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/tapete-7/manifest.json</link>
+				<pubDate>Mon, 22 Mar 2021 18:28:42 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/tapete-7/manifest.json</guid>
+				<description>&lt;p&gt;The next renovation is pending.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vielles chansons pour les petits enfants</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/vieilles-chansons-et-rondes/manifest.json</link>
+				<pubDate>Tue, 01 Dec 2020 09:52:28 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/vieilles-chansons-et-rondes/manifest.json</guid>
+				<description>&lt;p&gt;This is not an endpaper but a book cover (i.e. printed canvas), but it still fits into this collection,&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

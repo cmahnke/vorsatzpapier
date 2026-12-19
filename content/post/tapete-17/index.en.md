@@ -9,6 +9,8 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Yellow
+- Stripes
 resources:
 - src: "front.jxl"
   name: preview

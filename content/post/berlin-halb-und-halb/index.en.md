@@ -9,6 +9,9 @@ params:
 tags:
 - Book
 - bookEndPaper
+- Pink
+- Red
+- Figurative
 outputs:
   - iiif-manifest
   - html

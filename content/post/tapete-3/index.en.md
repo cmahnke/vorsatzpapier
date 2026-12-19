@@ -9,6 +9,10 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Blue
+- White
+- Floral
+- Stripes
 resources:
 - src: "front.jpg"
   name: preview

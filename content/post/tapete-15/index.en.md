@@ -9,6 +9,10 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Blue
+- Green
+- White
+- Geometric
 resources:
 - src: "front.jpg"
   name: preview

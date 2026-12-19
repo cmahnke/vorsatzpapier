@@ -12,6 +12,11 @@ outputs:
 tags:
 - Book
 - bookEndPaper
+- Brown
+- Orange
+- Red
+- Damask
+- Floral
 resources:
 - src: "front.jpg"
   name: front

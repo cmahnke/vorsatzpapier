@@ -9,6 +9,11 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Brown
+- Ochre
+- Orange
+- Floral
+- Ornamental
 resources:
 - src: "front.jxl"
   name: preview

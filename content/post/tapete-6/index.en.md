@@ -9,6 +9,11 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Cream
+- Green
+- Olive
+- Border
+- Damask
 resources:
 - src: "front.jpg"
   name: preview

@@ -9,6 +9,9 @@ params:
 tags:
 - Book
 - bookEndPaper
+- Cream
+- Olive
+- Abstract
 outputs:
   - iiif-manifest
   - html

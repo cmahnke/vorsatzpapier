@@ -12,6 +12,10 @@ outputs:
 tags:
 - Book
 - bookEndPaper
+- Beige
+- Brown
+- Abstract
+- Ornamental
 resources:
 - src: "front.jpg"
   name: front

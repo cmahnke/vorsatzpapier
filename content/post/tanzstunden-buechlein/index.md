@@ -12,6 +12,9 @@ outputs:
 tags:
 - bookEndPaper
 - Book
+- Cream
+- Red
+- Figurative
 resources:
 - src: "end-verso.jpg"
   name: preview

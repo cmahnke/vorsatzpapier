@@ -9,6 +9,11 @@ params:
 tags:
 - Book
 - bookEndPaper
+- Cream
+- Green
+- Red
+- Dots
+- Geometric
 outputs:
   - iiif-manifest
   - html

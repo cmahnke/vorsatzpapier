@@ -9,6 +9,9 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Beige
+- Orange
+- Plain
 resources:
 - src: "front.jpg"
   name: preview

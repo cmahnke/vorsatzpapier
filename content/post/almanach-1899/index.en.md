@@ -9,6 +9,11 @@ params:
 tags:
 - Book
 - bookEndPaper
+- Blue
+- Turquoise
+- Violet
+- Abstract
+- Marble
 outputs:
   - iiif-manifest
   - html

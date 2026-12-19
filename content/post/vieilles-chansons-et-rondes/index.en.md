@@ -11,6 +11,10 @@ outputs:
   - html
 tags:
 - Book
+- Grey
+- Red
+- Dots
+- Geometric
 resources:
 - src: "front.jpg"
   name: front

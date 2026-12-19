@@ -12,6 +12,10 @@ outputs:
 tags:
 - Book
 - bookEndPaper
+- Ochre
+- Red
+- Abstract
+- Geometric
 resources:
 - src: "front.jpg"
   name: front

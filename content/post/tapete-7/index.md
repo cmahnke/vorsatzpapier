@@ -9,6 +9,12 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Grey
+- Orange
+- Pink
+- White
+- Dots
+- Stripes
 resources:
 - src: "front.jpg"
   name: preview

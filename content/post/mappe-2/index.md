@@ -9,6 +9,10 @@ outputs:
   - html
 tags:
 - Portfolio
+- Cream
+- Yellow
+- Abstract
+- Geometric
 resources:
 - src: "front-verso.jpg"
   name: preview

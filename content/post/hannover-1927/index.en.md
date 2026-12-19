@@ -12,6 +12,9 @@ outputs:
 tags:
 - Book
 - bookEndPaper
+- Cream
+- Grey
+- Abstract
 resources:
 - src: "front.jxl"
   name: front

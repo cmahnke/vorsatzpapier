@@ -9,6 +9,11 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Green
+- Orange
+- Violet
+- Floral
+- Geometric
 resources:
 - src: "front.jpg"
   name: preview

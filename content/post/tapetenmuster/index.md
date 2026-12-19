@@ -9,6 +9,11 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Blue
+- Cream
+- Green
+- Border
+- Floral
 resources:
 - src: "img001.jpg"
   name: page

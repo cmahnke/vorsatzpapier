@@ -9,6 +9,11 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Beige
+- Green
+- Olive
+- Geometric
+- Grid
 resources:
 - src: "front.jpg"
   name: preview

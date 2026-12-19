@@ -12,6 +12,9 @@ outputs:
 tags:
 - Book
 - bookEndPaper
+- Cream
+- Olive
+- Figurative
 resources:
 - src: "front.jpg"
   name: front

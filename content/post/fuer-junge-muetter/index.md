@@ -9,6 +9,10 @@ params:
 tags:
 - Book
 - bookEndPaper
+- Cream
+- Grey
+- Grid
+- Ornamental
 outputs:
   - iiif-manifest
   - html

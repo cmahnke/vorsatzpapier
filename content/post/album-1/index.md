@@ -9,6 +9,9 @@ outputs:
   - html
 tags:
 - Portfolio
+- Cream
+- Olive
+- Ornamental
 resources:
 - src: "front.jpg"
   params:

@@ -10,6 +10,10 @@ tags:
 - Book
 - bookEndPaper
 - Wallpaper
+- Green
+- Grey
+- Abstract
+- Geometric
 outputs:
   - iiif-manifest
   - html

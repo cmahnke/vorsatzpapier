@@ -9,6 +9,12 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Cream
+- Ochre
+- Orange
+- Red
+- Geometric
+- Stripes
 resources:
 - src: "front.jxl"
   name: preview

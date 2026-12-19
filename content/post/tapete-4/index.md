@@ -9,6 +9,10 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Blue
+- Gold
+- Damask
+- Ornamental
 resources:
 - src: "front.jpg"
   name: preview

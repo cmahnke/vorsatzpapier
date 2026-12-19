@@ -9,6 +9,11 @@ outputs:
   - html
 tags:
 - Portfolio
+- Cream
+- Green
+- Pink
+- Red
+- Floral
 resources:
 - src: "front-verso.jpg"
   name: preview

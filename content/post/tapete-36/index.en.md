@@ -9,6 +9,9 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Cream
+- Yellow
+- Figurative
 resources:
 - src: "front.jxl"
   name: preview

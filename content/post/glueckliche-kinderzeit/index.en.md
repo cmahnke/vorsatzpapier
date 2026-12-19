@@ -12,6 +12,11 @@ outputs:
 tags:
 - Book
 - bookEndPaper
+- Blue
+- Cream
+- Orange
+- Figurative
+- Geometric
 resources:
 - src: "front.jpg"
   name: front

@@ -12,6 +12,9 @@ outputs:
 tags:
 - Book
 - Wallpaper
+- Grey
+- White
+- Grid
 resources:
 - src: "cover.jpg"
   name: cover

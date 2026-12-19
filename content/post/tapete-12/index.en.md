@@ -9,6 +9,11 @@ outputs:
   - html
 tags:
 - Wallpaper
+- Cream
+- Green
+- Ochre
+- Olive
+- Floral
 resources:
 - src: "front.jpg"
   name: preview

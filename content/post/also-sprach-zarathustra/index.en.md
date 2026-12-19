@@ -9,6 +9,9 @@ params:
 tags:
 - Book
 - bookEndPaper
+- Olive
+- Yellow
+- Floral
 outputs:
   - iiif-manifest
   - html

@@ -9,6 +9,7 @@ params:
 tags:
 - Book
 - bookEndPaper
+- Fabric
 - Blue
 - Cream
 - Green

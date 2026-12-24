@@ -11,6 +11,7 @@ outputs:
   - html
 tags:
 - Book
+- Fabric
 - Grey
 - Red
 - Dots

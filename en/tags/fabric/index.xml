@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fabric on Vorsatzpapier</title>
+		<link>https://vorsatzpapier.projektemacher.org/en/tags/fabric/collection.json</link>
+		<description>Recent content in Fabric on Vorsatzpapier</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+			<managingEditor>mail@christianmahnke.de (Christian Mahnke)</managingEditor>
+		
+		
+			<webMaster>mail@christianmahnke.de (Christian Mahnke)</webMaster>
+		
+		
+			<copyright>&lt;a href=&#34;https://projektemacher.org/&#34; target=&#34;_blank&#34;&gt;Projektemacher&lt;/a&gt;</copyright>
+		
+		
+			<atom:link href="https://vorsatzpapier.projektemacher.org/en/tags/fabric/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Photo album</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/photo-album-1/manifest.json</link>
+				<pubDate>Sat, 12 Dec 2026 10:28:42 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/photo-album-1/manifest.json</guid>
+				<description>&lt;p&gt;This is the cloth cover of a photo album from the early 1930s.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Photo album</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/photo-album-2/manifest.json</link>
+				<pubDate>Tue, 12 May 2026 10:28:42 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/photo-album-2/manifest.json</guid>
+				<description>&lt;p&gt;This is the cloth cover of a photo album from the early 1930s.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Das Füllhorn der Fee</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/das-fuellhorn-der-fee/manifest.json</link>
+				<pubDate>Tue, 08 Jun 2021 19:57:53 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/das-fuellhorn-der-fee/manifest.json</guid>
+				<description>&lt;p&gt;This book not only has a beautiful deep blue endpaper, but is also covered with a patterned, padded fabric.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vielles chansons pour les petits enfants</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/vieilles-chansons-et-rondes/manifest.json</link>
+				<pubDate>Tue, 01 Dec 2020 09:52:28 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/vieilles-chansons-et-rondes/manifest.json</guid>
+				<description>&lt;p&gt;This is not an endpaper but a book cover (i.e. printed canvas), but it still fits into this collection,&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Stoff on Vorsatzpapier</title>
+		<link>https://vorsatzpapier.projektemacher.org/tags/fabric/collection.json</link>
+		<description>Recent content in Stoff on Vorsatzpapier</description>
+		<generator>Hugo</generator>
+		<language>de</language>
+		
+			<managingEditor>mail@christianmahnke.de (Christian Mahnke)</managingEditor>
+		
+		
+			<webMaster>mail@christianmahnke.de (Christian Mahnke)</webMaster>
+		
+		
+			<copyright>&lt;a href=&#34;https://projektemacher.org/&#34; target=&#34;_blank&#34;&gt;Projektemacher&lt;/a&gt;</copyright>
+		
+		
+			<atom:link href="https://vorsatzpapier.projektemacher.org/tags/fabric/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fotoalbum</title>
+				<link>https://vorsatzpapier.projektemacher.org/post/photo-album-1/manifest.json</link>
+				<pubDate>Sat, 12 Dec 2026 10:28:42 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/post/photo-album-1/manifest.json</guid>
+				<description>&lt;p&gt;Dies ist der Stoffumschlag eines Fotoalbums von Anfang der 1930er Jahre.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Fotoalbum</title>
+				<link>https://vorsatzpapier.projektemacher.org/post/photo-album-2/manifest.json</link>
+				<pubDate>Tue, 12 May 2026 10:28:42 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/post/photo-album-2/manifest.json</guid>
+				<description>&lt;p&gt;Dies ist der Stoffumschlag eines Fotoalbums von Anfang der 1930er Jahre.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Das Füllhorn der Fee</title>
+				<link>https://vorsatzpapier.projektemacher.org/post/das-fuellhorn-der-fee/manifest.json</link>
+				<pubDate>Tue, 08 Jun 2021 19:57:53 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/post/das-fuellhorn-der-fee/manifest.json</guid>
+				<description>&lt;p&gt;Die Buch hat nicht nur ein schönes tiefblaues Vorsatzpapier, sondern ist auch mit einem gemustertem, gepolstertem Stoff bespannt.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vielles chansons pour les petits enfants</title>
+				<link>https://vorsatzpapier.projektemacher.org/post/vieilles-chansons-et-rondes/manifest.json</link>
+				<pubDate>Tue, 01 Dec 2020 09:52:28 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/post/vieilles-chansons-et-rondes/manifest.json</guid>
+				<description>&lt;p&gt;Dies ist zwar kein Vorsatzpapier sondern ein Buchdeckel (also bedruckter Stoff), aber es passt trotzdem in diese Sammlung,&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Unifarben on Vorsatzpapier</title>
+		<link>https://vorsatzpapier.projektemacher.org/tags/plain/collection.json</link>
+		<description>Recent content in Unifarben on Vorsatzpapier</description>
+		<generator>Hugo</generator>
+		<language>de</language>
+		
+			<managingEditor>mail@christianmahnke.de (Christian Mahnke)</managingEditor>
+		
+		
+			<webMaster>mail@christianmahnke.de (Christian Mahnke)</webMaster>
+		
+		
+			<copyright>&lt;a href=&#34;https://projektemacher.org/&#34; target=&#34;_blank&#34;&gt;Projektemacher&lt;/a&gt;</copyright>
+		
+		
+			<atom:link href="https://vorsatzpapier.projektemacher.org/tags/plain/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tapete</title>
+				<link>https://vorsatzpapier.projektemacher.org/post/tapete-11/manifest.json</link>
+				<pubDate>Mon, 19 Apr 2021 18:28:42 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/post/tapete-11/manifest.json</guid>
+				<description>&lt;p&gt;Die nächste Renovierung steht an, dies ist die fünfte Tapete.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Silber on Vorsatzpapier</title>
+		<link>https://vorsatzpapier.projektemacher.org/tags/silver/collection.json</link>
+		<description>Recent content in Silber on Vorsatzpapier</description>
+		<generator>Hugo</generator>
+		<language>de</language>
+		
+			<managingEditor>mail@christianmahnke.de (Christian Mahnke)</managingEditor>
+		
+		
+			<webMaster>mail@christianmahnke.de (Christian Mahnke)</webMaster>
+		
+		
+			<copyright>&lt;a href=&#34;https://projektemacher.org/&#34; target=&#34;_blank&#34;&gt;Projektemacher&lt;/a&gt;</copyright>
+		
+		
+			<atom:link href="https://vorsatzpapier.projektemacher.org/tags/silver/index.xml" rel="self" type="application/rss+xml" />
+	</channel>
+</rss>

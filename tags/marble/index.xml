@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Marmoriert on Vorsatzpapier</title>
+		<link>https://vorsatzpapier.projektemacher.org/tags/marble/collection.json</link>
+		<description>Recent content in Marmoriert on Vorsatzpapier</description>
+		<generator>Hugo</generator>
+		<language>de</language>
+		
+			<managingEditor>mail@christianmahnke.de (Christian Mahnke)</managingEditor>
+		
+		
+			<webMaster>mail@christianmahnke.de (Christian Mahnke)</webMaster>
+		
+		
+			<copyright>&lt;a href=&#34;https://projektemacher.org/&#34; target=&#34;_blank&#34;&gt;Projektemacher&lt;/a&gt;</copyright>
+		
+		
+			<atom:link href="https://vorsatzpapier.projektemacher.org/tags/marble/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Almanach 1899</title>
+				<link>https://vorsatzpapier.projektemacher.org/post/almanach-1899/manifest.json</link>
+				<pubDate>Mon, 24 May 2021 19:57:53 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/post/almanach-1899/manifest.json</guid>
+				<description>&lt;p&gt;Hauptthema war damals der &lt;a data-wikidata-entity=&#34;Q12583&#34; href=&#34;https://de.wikipedia.org/wiki/Spanisch-Amerikanischer_Krieg&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Spanisch-Amerikanischer Krieg&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

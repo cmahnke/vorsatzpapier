@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Bordüre on Vorsatzpapier</title>
+		<link>https://vorsatzpapier.projektemacher.org/tags/border/collection.json</link>
+		<description>Recent content in Bordüre on Vorsatzpapier</description>
+		<generator>Hugo</generator>
+		<language>de</language>
+		
+			<managingEditor>mail@christianmahnke.de (Christian Mahnke)</managingEditor>
+		
+		
+			<webMaster>mail@christianmahnke.de (Christian Mahnke)</webMaster>
+		
+		
+			<copyright>&lt;a href=&#34;https://projektemacher.org/&#34; target=&#34;_blank&#34;&gt;Projektemacher&lt;/a&gt;</copyright>
+		
+		
+			<atom:link href="https://vorsatzpapier.projektemacher.org/tags/border/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tapete</title>
+				<link>https://vorsatzpapier.projektemacher.org/post/tapete-6/manifest.json</link>
+				<pubDate>Thu, 07 Jan 2021 10:28:42 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/post/tapete-6/manifest.json</guid>
+				<description>&lt;p&gt;Die Renovierung ist langsam abgeschlossen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tapetenmuster</title>
+				<link>https://vorsatzpapier.projektemacher.org/post/tapetenmuster/manifest.json</link>
+				<pubDate>Tue, 15 Sep 2020 07:39:09 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/post/tapetenmuster/manifest.json</guid>
+				<description>&lt;p&gt;Dies sind handgemalte Tapetenmuster - erstanden beim besten Anbieter von historischen Tapeten in Göttingen - &lt;a href=&#34;http://zeitzeug.de/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Zeitzeug&lt;/a&gt;. Dort findet ihr eine große Auswahl an Tapeten für eure Renovierungsprojekte.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

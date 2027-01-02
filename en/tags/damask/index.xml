@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Damask on Vorsatzpapier</title>
+		<link>https://vorsatzpapier.projektemacher.org/en/tags/damask/collection.json</link>
+		<description>Recent content in Damask on Vorsatzpapier</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+			<managingEditor>mail@christianmahnke.de (Christian Mahnke)</managingEditor>
+		
+		
+			<webMaster>mail@christianmahnke.de (Christian Mahnke)</webMaster>
+		
+		
+			<copyright>&lt;a href=&#34;https://projektemacher.org/&#34; target=&#34;_blank&#34;&gt;Projektemacher&lt;/a&gt;</copyright>
+		
+		
+			<atom:link href="https://vorsatzpapier.projektemacher.org/en/tags/damask/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Wallpaper</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/tapete-38/manifest.json</link>
+				<pubDate>Thu, 05 Dec 2024 10:00:00 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/tapete-38/manifest.json</guid>
+				<description>&lt;p&gt;One of the wallpapers from this year&amp;rsquo;s Christmas cards&amp;hellip;&lt;/p&gt;&#xA;&lt;div class=&#34;source&#34;&gt;&#xA;Found at the &lt;a href=&#34;https://www.facebook.com/vintagebythesea/?locale=de_DE&#34;&gt;Vintage Wonderland Hannover&lt;/a&gt;...&#xA;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Wallpaper</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/tapete-22/manifest.json</link>
+				<pubDate>Thu, 22 Aug 2024 13:28:42 +0100</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/tapete-22/manifest.json</guid>
+				<description>&lt;p&gt;&lt;a target=&#34;_blank&#34; href=&#34;http://zeitzeug.de/&#34;&gt;Zeitzeug&lt;/a&gt; is dissolving the wallpaper collection.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Turquie</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/turquie/manifest.json</link>
+				<pubDate>Tue, 13 Jul 2021 18:08:28 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/turquie/manifest.json</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Wallpaper</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/tapete-6/manifest.json</link>
+				<pubDate>Thu, 07 Jan 2021 10:28:42 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/tapete-6/manifest.json</guid>
+				<description>&lt;p&gt;The renovation is slowly nearing its completion.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Wallpaper</title>
+				<link>https://vorsatzpapier.projektemacher.org/en/post/tapete-4/manifest.json</link>
+				<pubDate>Thu, 19 Nov 2020 19:23:42 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://vorsatzpapier.projektemacher.org/en/post/tapete-4/manifest.json</guid>
+				<description>&lt;p&gt;Another of my new wall papers.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
